@@ -1,0 +1,22 @@
+/* its a Global CSS file */
+
+.form-control::placeholder {
+  color: #9ca3af; /* light gray */
+  opacity: 1;
+}
+
+
+
+
+/* for ChatBot scrollbar */
+
+
+/* Hide scrollbar but keep scrolling */
+.chat-area::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+.chat-area {
+  scrollbar-width: none;
+}
